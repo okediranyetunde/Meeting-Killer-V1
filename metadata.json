@@ -1,0 +1,6 @@
+{
+  "name": "The Resume Roaster",
+  "description": "An brutally honest AI career coach and ATS specialist that roasts your CV with humor, honesty, and actionable rewrites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
